@@ -1,0 +1,13 @@
+{
+  "_comment": "FIFA bracket order: QF pairs are (tie1,tie2), (tie3,tie4), (tie5,tie6), (tie7,tie8). When a tie finishes, replace it with {\"winner\": \"Team\"}. Set \"home\": \"Team\" if one side has home advantage in that tie. Verify ties 3-6 order against fifa.com bracket (matches 93-96).",
+  "round_of_16": [
+    {"a": "Paraguay", "b": "France"},
+    {"winner": "Morocco"},
+    {"a": "Portugal", "b": "Spain"},
+    {"a": "United States", "b": "Belgium", "home": "United States"},
+    {"a": "Brazil", "b": "Norway"},
+    {"a": "Mexico", "b": "England", "home": "Mexico"},
+    {"a": "Argentina", "b": "Egypt"},
+    {"a": "Switzerland", "b": "Colombia"}
+  ]
+}
